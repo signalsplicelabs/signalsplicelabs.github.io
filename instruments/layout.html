@@ -1,0 +1,45 @@
+---
+layout: default
+title: Layout Synthesizer
+section: Instruments
+permalink: /instruments/layout/
+---
+<section class="instrument-detail">
+    {% include instrument-nav.html %}
+    <div class="catalogue-intro instrument-intro">
+      <div>
+        <p class="instrument-kicker">LS-01 / Procedural space</p>
+        <h1>Layout Synthesizer</h1>
+        <p class="catalogue-description">An instrument for discovering dungeon layouts. Explore variations of different generators, develop a spatial idea through successive mutations and test how the resulting geometry feels to walk through.</p>
+      </div>
+      <dl class="catalogue-spec"><dt>Generators</dt><dd>Accretion / Network / Standard</dd>
+        <dt>Bank capacity</dt><dd>16 candidates</dd>
+        <dt>Output</dt><dd>Saved geometry and generator patches</dd>
+        <dt>Status</dt><dd>Internal development</dd></dl>
+    </div>
+    <figure class="instrument-shot instrument-shot-main">
+    <a href="/assets/instruments/ls-bank.png" aria-label="Open full-resolution screenshot — Network generator · Sixteen descendants at 30% mutation">
+      <img src="/assets/instruments/ls-bank.png" width="1536" height="864" alt="A bank of sixteen related dungeon layouts with highlighted entrances and exits, parameter dials and geometry statistics." >
+    </a>
+    <figcaption><span>Network generator · Sixteen descendants at 30% mutation</span><span aria-hidden="true">↗</span></figcaption>
+  </figure>
+    <section class="instrument-workflows" aria-label="Workflow">
+      <div><h2>Explore</h2><p>Generate candidates using Accretion, Network or the game’s Standard generator. Compare room count, floor area and entrance-to-exit distance.</p></div>
+      <div><h2>Mutate</h2><p>Select a parent, adjust generator parameters and breed a new bank of related layouts. Change mutation intensity independently of the generator controls.</p></div>
+      <div><h2>Walk and bookmark</h2><p>Enter a floor with movement, darkness and flashlight mechanics. Bookmark the exact geometry and generator patch for later inspection.</p></div>
+    </section>
+
+    <div class="catalogue-heading"><h2>Additional views</h2><span>Select an image to enlarge</span></div>
+    <div class="instrument-gallery"><figure class="instrument-shot">
+    <a href="/assets/instruments/ls-plan.png" aria-label="Open full-resolution screenshot — Network generator · Plan">
+      <img src="/assets/instruments/ls-plan.png" width="1536" height="864" alt="Full-sized generated floor plan showing rooms and connecting corridors with parameter controls." loading="lazy">
+    </a>
+    <figcaption><span>Network generator · Plan</span><span aria-hidden="true">↗</span></figcaption>
+  </figure><figure class="instrument-shot">
+    <a href="/assets/instruments/ls-walk.png" aria-label="Open full-resolution screenshot — Network generator · Walk">
+      <img src="/assets/instruments/ls-walk.png" width="1536" height="864" alt="The same layout seen from the player’s perspective with fog of war." loading="lazy">
+    </a>
+    <figcaption><span>Network generator · Walk</span><span aria-hidden="true">↗</span></figcaption>
+  </figure></div>
+    <p class="instrument-detail-return"><a class="back" href="/instruments/">← Back to instrument catalogue</a></p>
+  </section>

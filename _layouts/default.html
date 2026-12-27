@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" type="application/rss+xml" title="Technical bulletins" href="/feed.xml">
+  <link rel="icon" type="image/svg+xml" href="/assets/insignia.svg">
+  <link rel="stylesheet" href="/assets/workstation.css">
+</head>
+<body class="crt">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site">
+    <header>
+      <a href="/" class="brand"><img class="insignia" src="/assets/insignia.svg" width="48" height="48" alt="">Signal Splice Labs</a>
+      <nav aria-label="Studio">
+        {% assign sections = "Bulletin,Projects,Instruments,About" | split: "," %}
+        {% for section in sections %}
+          <a href="/{{ section | downcase }}/"{% if page.section == section %} class="active" aria-current="location"{% endif %}>{{ section }}</a>
+        {% endfor %}
+        <a href="/feed.xml">RSS</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      {{ content
+        | replace: 'href="/assets/', 'target="_blank" rel="noopener" title="Opens in a new tab" href="/assets/'
+        | replace: 'href="https://', 'target="_blank" rel="noopener" title="Opens in a new tab" href="https://'
+        | replace: 'href="http://', 'target="_blank" rel="noopener" title="Opens in a new tab" href="http://'
+      }}
+    </main>
+    <footer>
+      <span>{{ site.description }}</span>
+      <span>© {{ site.time | date: "%Y" }} ytheloz &nbsp; / &nbsp; Brazil</span>
+    </footer>
+  </div>
+</body>
+</html>

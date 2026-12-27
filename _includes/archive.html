@@ -1,0 +1,13 @@
+<section class="archive">
+  <div class="label">
+    {% if page.section == 'Bulletin' %}<h1>Technical bulletins</h1>{% else %}<h2>Technical bulletins</h2>{% endif %}
+  </div>
+  {% for post in site.posts %}
+    <a class="row" href="{{ post.url }}">
+      <span>TB–{{ post.bulletin }}</span>
+      <strong>{{ post.title | escape }}</strong>
+      <small>{{ post.date | date: "%d %b %Y" }}</small>
+      <b aria-hidden="true">↗</b>
+    </a>
+  {% endfor %}
+</section>

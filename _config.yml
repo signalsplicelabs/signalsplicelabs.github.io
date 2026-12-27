@@ -1,0 +1,18 @@
+title: Signal Splice Labs
+description: Experimental software and recreational computing.
+url: https://signalsplicelabs.github.io
+baseurl: ""
+permalink: /bulletin/:title/
+exclude:
+  - README.md
+  - _studies
+  - vendor
+kramdown:
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+defaults:
+  - scope:
+      type: posts
+      path: ""
+    values:
+      layout: bulletin
+      section: Bulletin

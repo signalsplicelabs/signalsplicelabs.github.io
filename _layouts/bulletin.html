@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article>
+  <a href="/bulletin/" class="back">← All bulletins</a>
+  <div class="label">Technical bulletin &nbsp; / &nbsp; TB–{{ page.bulletin }}</div>
+  <h1>{{ page.title | escape }}</h1>
+  <div class="by">{{ page.author }} / {{ page.date | date: "%d %B %Y" }} / {{ page.project }}</div>
+  <div class="body bulletin-body">
+    {{ content }}
+    <a href="/bulletin/" class="back">← All bulletins</a>
+  </div>
+</article>
