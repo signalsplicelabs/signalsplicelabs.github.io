@@ -195,7 +195,10 @@ pre,.screen{font:16px/1.6 var(--mono);background:#121714;color:#a9d49b;padding:2
 .project-systems{margin:0 0 42px}
 .project-systems section{border-left:2px solid var(--accent);padding:12px 20px;background:color-mix(in srgb,var(--fg) 4%,var(--bg))}
 .project-systems h3,.project-resource h3{font:bold 23px/1.2 var(--head);letter-spacing:-.035em;margin:0 0 10px}
-.project-gallery{margin-bottom:42px}
+.project-gallery{margin-bottom:42px;grid-auto-rows:1fr}
+.project-gallery .instrument-shot{display:flex;flex-direction:column;min-width:0}
+.project-gallery .instrument-shot img{aspect-ratio:16/9;object-fit:contain}
+.project-gallery .instrument-shot figcaption{flex:1}
 .project-context{border-bottom:1px dashed var(--line);padding-bottom:32px}
 .project-resource{border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
 .project-resource h3{flex:1;margin:0}
