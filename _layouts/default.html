@@ -20,7 +20,7 @@
         {% for section in sections %}
           <a href="/{{ section | downcase }}/"{% if page.section == section %} class="active" aria-current="location"{% endif %}>{{ section }}</a>
         {% endfor %}
-        <a href="/feed.xml">RSS</a>
+        <a href="/rss/"{% if page.section == 'RSS' %} class="active" aria-current="page"{% endif %}>RSS</a>
       </nav>
     </header>
     <main id="main" tabindex="-1">

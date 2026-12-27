@@ -1,0 +1,19 @@
+---
+layout: default
+section: RSS
+title: RSS
+permalink: /rss/
+description: Subscribe to Signal Splice Labs technical bulletins with an RSS reader.
+---
+<article>
+  <div class="label">Technical bulletins</div>
+  <h1>Subscribe via RSS</h1>
+  <div class="body">
+    <p>Follow Signal Splice Labs in your RSS reader to receive new technical bulletins as they are published.</p>
+    <p>Copy the feed address below and add it to your preferred RSS reader.</p>
+    <label for="feed-address">RSS feed address</label>
+    <input id="feed-address" class="feed-address" type="url" readonly value="{{ '/feed.xml' | absolute_url }}">
+    <p><a href="/feed.xml" target="_blank" rel="noopener">Open XML feed ↗</a></p>
+    <p><a href="/bulletin/" class="back">← All bulletins</a></p>
+  </div>
+</article>

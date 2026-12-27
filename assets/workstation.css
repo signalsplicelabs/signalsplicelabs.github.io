@@ -47,6 +47,7 @@ article h1{max-width:24ch;font-size:clamp(42px,5.4vw,78px)}
 .body h2{font:bold 30px/1.2 var(--head);letter-spacing:-.035em;margin:1.5em 0 .5em}
 .body .intro{font-size:1.23em;line-height:1.42}
 .body kbd{font: .8em var(--mono);border:1px solid var(--line);padding:2px 4px}
+.feed-address{display:block;width:100%;padding:12px;margin-top:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:16px var(--mono)}
 .body figure{background:#e8e5da;color:#252724;border:1px solid #99988c;padding:24px 14px 10px;margin:36px 0}
 .body figcaption{border-top:1px solid #99988c;padding-top:10px}
 button{font-size:14px;padding:10px;background:#252724;color:white}
